@@ -1,7 +1,7 @@
 {
  "name": "Belly Dash",
  "short_name": "Belly Dash",
- "description": "Slide a penguin down an 8.7 km ice track at 400 km/h. Four rivals, tunnels, loops and huge jumps. Free, no sign-up, best on a phone held sideways.",
+ "description": "Slide a penguin down ice tracks at 400 km/h: a glacier, the deep sea, a volcano and a neon city. Race your friends with one link, or four computer penguins. Free, no sign-up, best on a phone held sideways.",
  "start_url": "./",
  "scope": "./",
  "display": "fullscreen",
